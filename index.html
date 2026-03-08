@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=EG+Garamond:ital,wght@0,400;0,600;1,400&family=Fira+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Twilight Pomodoro App</title>
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <div class="app-container">
+      
+      <svg class="doodle sparkle top-left" viewBox="0 0 20 20" fill="currentColor">
+        <path d="M10 0 C10 5 15 10 20 10 C15 10 10 15 10 20 C10 15 5 10 0 10 C5 10 10 5 10 0 Z" />
+      </svg>
+      <svg class="doodle saturn top-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="12" cy="12" r="5" fill="currentColor" fill-opacity="0.3"/>
+        <ellipse cx="12" cy="12" rx="11" ry="3" transform="rotate(-25 12 12)" />
+      </svg>
+      <svg class="doodle bow bottom-left" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 12 L4 6 L4 18 Z M12 12 L20 6 L20 18 Z"/>
+        <circle cx="12" cy="12" r="2" fill="#fff"/>
+      </svg>
+      <svg class="doodle sparkle bottom-right" viewBox="0 0 20 20" fill="currentColor">
+        <path d="M10 0 C10 5 15 10 20 10 C15 10 10 15 10 20 C10 15 5 10 0 10 C5 10 10 5 10 0 Z" />
+      </svg>
+
+      <div class="header">
+        <h1>Focus</h1>
+        <p class="app-message quote-text" id="quote-display">Embrace the Peace</p>
+      </div>
+
+      <div class="app-circle">
+        <div class="circle-shape">
+          <div class="semi-circle right-side circle-mask"></div>
+          <div class="semi-circle right-side circle"></div>
+          <div class="semi-circle left-side circle-mask"></div>
+          <div class="semi-circle left-side circle"></div>
+        </div>
+        
+        <div class="app-counter-box">
+          <p><span class="minutes">25</span>:<span class="seconds">00</span></p>
+        </div>
+      </div>
+
+      <button class="btn-start">Start Session</button>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
